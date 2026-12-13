@@ -25,4 +25,4 @@
 | `My AI Usage` in README | Deliverables | `README.md` | Present (user to review reflection) | Implemented and verified |
 | Original AI prompts in `prompts/` | Deliverables | `prompts/` | Transcript copied | Implemented and verified |
 | Screenshots & Test Report | Deliverables | `screenshots/` + `docs/TEST_REPORT.md` | 12 real screenshots | Implemented and verified |
-| Live cloud deployment (optional) | Deliverables | `render.yaml` + `frontend/vercel.json` | Config ready; awaiting user deploy | Partial (configs ready) |
+| Live cloud deployment (optional) | Deliverables | `render.yaml` + `frontend/vercel.json` | Deployed on Vercel + Render + Render PostgreSQL | Implemented and verified |

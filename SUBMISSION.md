@@ -5,8 +5,8 @@
 - **Project Name**: Converge — Event Ticket Booking System (`Discover. Book. Experience.`)
 - **Assessment**: Incubyte Hiring Assessment (TDD Kata)
 - **Public GitHub Repository**: https://github.com/supriyachaurasiya1503/TDD-Kata-Event-Ticket-Booking-System
-- **Live Website URL**: Pending cloud hosting login/deployment (see `docs/DEPLOYMENT.md`; `render.yaml` and `frontend/vercel.json` are ready)
-- **Backend API / Health Check**: Pending cloud hosting deployment (`/api/health`)
+- **Live Website URL**: https://tdd-kata-event-ticket-booking-syste-ruby.vercel.app
+- **Backend API / Health Check**: https://converge-api-hbfg.onrender.com/api/health
 
 ## Key Deliverable Locations
 - **README**: [README.md](README.md) (includes `My AI Usage`, screenshots, setup, and API overview)

@@ -6,5 +6,5 @@
 - **Backend Setup Status**: Complete (29/29 tests passing, 90.31% statement coverage, 0 lint/type errors, build passing)
 - **Frontend Setup Status**: Complete (3/3 RTL tests passing, 0 lint/type errors, Vite build passing)
 - **E2E & Screenshots Status**: Complete (2/2 Playwright E2E tests passing, 12 real screenshots in `screenshots/`)
-- **Deployment Status**: Deployment configs ready (`render.yaml`, `frontend/vercel.json`, `.github/workflows/ci.yml`); awaiting user-triggered cloud deployment if desired
-- **Next Action**: User to review personal reflection in `README.md`, push to GitHub (`https://github.com/supriyachaurasiya1503/TDD-Kata-Event-Ticket-Booking-System`), and submit.
+- **Deployment Status**: Live on Vercel (`https://tdd-kata-event-ticket-booking-syste-ruby.vercel.app`) + Render (`https://converge-api-hbfg.onrender.com`) + Render PostgreSQL
+- **Next Action**: Final live end-to-end verification after Render `CORS_ORIGIN` and seed update.

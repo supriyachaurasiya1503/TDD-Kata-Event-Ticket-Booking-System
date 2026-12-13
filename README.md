@@ -2,6 +2,13 @@
 
 A full-stack, production-quality **Event Ticket Booking System** built with **Node.js, TypeScript, Express, Prisma, PostgreSQL, React, Vite, and Tailwind CSS** using genuine **Red-Green-Refactor Test-Driven Development (TDD)** for the Incubyte Hiring Assessment.
 
+## Live Demo
+- **Live Website (Vercel)**: https://tdd-kata-event-ticket-booking-syste-ruby.vercel.app
+- **Backend API Health Check (Render)**: https://converge-api-hbfg.onrender.com/api/health
+- **GitHub Repository**: https://github.com/supriyachaurasiya1503/TDD-Kata-Event-Ticket-Booking-System
+
+> Note: The backend is hosted on Render's free tier and may take ~30–50 seconds to wake up on the very first request after inactivity.
+
 ---
 
 ## Features
