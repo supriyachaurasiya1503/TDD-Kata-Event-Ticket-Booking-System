@@ -3,7 +3,7 @@ import cors from 'cors';
 import helmet from 'helmet';
 import { env } from './config/env.js';
 import { authRouter } from './routes/auth.routes.js';
-import { authenticate, requireAdmin } from './middleware/auth.js';
+import { eventRouter } from './routes/event.routes.js';
 import { errorHandler } from './middleware/errorHandler.js';
 
 export function createApp() {
@@ -23,15 +23,7 @@ export function createApp() {
   });
 
   app.use('/api/auth', authRouter);
-
-  // Temporary protected placeholders until events & bookings TDD cycles
-  app.get('/api/events', authenticate, (_req, res) => {
-    res.status(200).json({ events: [] });
-  });
-
-  app.post('/api/events', authenticate, requireAdmin, (_req, res) => {
-    res.status(501).json({ error: { code: 'NOT_IMPLEMENTED', message: 'Not yet implemented' } });
-  });
+  app.use('/api/events', eventRouter);
 
   app.use(errorHandler);
 
