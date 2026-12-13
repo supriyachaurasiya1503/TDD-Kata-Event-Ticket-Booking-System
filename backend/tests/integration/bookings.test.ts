@@ -11,7 +11,6 @@ describe('Bookings, Inventory & Cancellation API', () => {
   let user1Token: string;
   let user2Token: string;
   let user1Id: string;
-  let user2Id: string;
 
   const futureDate = (daysFromNow: number) =>
     new Date(Date.now() + daysFromNow * 24 * 60 * 60 * 1000);
@@ -37,7 +36,6 @@ describe('Bookings, Inventory & Cancellation API', () => {
     });
 
     user1Id = user1.id;
-    user2Id = user2.id;
 
     adminToken = jwt.sign(
       { sub: admin.id, email: admin.email, role: 'ADMIN' },
