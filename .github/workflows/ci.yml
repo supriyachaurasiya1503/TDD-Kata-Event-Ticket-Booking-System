@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: converge
+          POSTGRES_PASSWORD: converge_test_password
+          POSTGRES_DB: converge_test_db
+        ports:
+          - 5433:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm --workspace=backend run db:generate
+      - run: npm --workspace=backend run db:migrate
+        env:
+          DATABASE_URL: postgresql://converge:converge_test_password@localhost:5433/converge_test_db?schema=public
+      - run: npm --workspace=backend run lint
+      - run: npm --workspace=backend run typecheck
+      - run: npm --workspace=backend run test
+        env:
+          DATABASE_URL: postgresql://converge:converge_test_password@localhost:5433/converge_test_db?schema=public
+          TEST_DATABASE_URL: postgresql://converge:converge_test_password@localhost:5433/converge_test_db?schema=public
+          JWT_SECRET: ci-test-jwt-secret-key-minimum-32-characters
+      - run: npm --workspace=backend run build
+
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm --workspace=frontend run lint
+      - run: npm --workspace=frontend run typecheck
+      - run: npm --workspace=frontend run test
+      - run: npm --workspace=frontend run build
