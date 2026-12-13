@@ -1,0 +1,40 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: converge-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: converge
+      POSTGRES_PASSWORD: converge_dev_password
+      POSTGRES_DB: converge_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - converge_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U converge -d converge_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  postgres-test:
+    image: postgres:16-alpine
+    container_name: converge-postgres-test
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: converge
+      POSTGRES_PASSWORD: converge_test_password
+      POSTGRES_DB: converge_test_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - converge_pgdata_test:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U converge -d converge_test_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  converge_pgdata:
+  converge_pgdata_test:
