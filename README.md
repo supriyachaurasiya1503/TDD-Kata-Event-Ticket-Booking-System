@@ -117,8 +117,8 @@ See [docs/TEST_REPORT.md](docs/TEST_REPORT.md) and [docs/TDD_LOG.md](docs/TDD_LO
 - Every AI-assisted Git commit includes the `Co-authored-by: Antigravity <AI@users.noreply.github.com>` trailer.
 - Complete unedited session transcripts are preserved in [`prompts/`](prompts/).
 
-> **Personal Reflection
-> Using Antigravity significantly accelerated boilerplate setup, test-case brainstorming, and end-to-end verification, allowing me to focus more on enforcing strict business rules and concurrency invariants. Following genuine Red-Green-Refactor cycles kept the AI output disciplined—every endpoint and edge case was validated by failing integration tests against a real PostgreSQL database before writing implementation code. Reviewing each diff, running Playwright end-to-end checks, and auditing all database transactions ensured I understood and verified every architectural decision in the final codebase.
+> ** ###Personal Reflection
+-Using Antigravity significantly accelerated boilerplate setup, test-case brainstorming, and end-to-end verification, allowing me to focus more on enforcing strict business rules and concurrency invariants. Following genuine Red-Green-Refactor cycles kept the AI output disciplined—every endpoint and edge case was validated by failing integration tests against a real PostgreSQL database before writing implementation code. Reviewing each diff, running Playwright end-to-end checks, and auditing all database transactions ensured I understood and verified every architectural decision in the final codebase.
 ---
 
 ## Author
