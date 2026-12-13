@@ -94,8 +94,10 @@ See [docs/TEST_REPORT.md](docs/TEST_REPORT.md) and [docs/TDD_LOG.md](docs/TDD_LO
 - [Test Report](docs/TEST_REPORT.md)
 - [Requirements Traceability](docs/REQUIREMENTS_TRACEABILITY.md)
 - [Engineering Decisions](docs/ENGINEERING_DECISIONS.md)
+- [Deployment Guide](docs/DEPLOYMENT.md)
 - [Demo Script](docs/DEMO_SCRIPT.md)
 - [Technical Interview Prep](docs/INTERVIEW_PREP.md)
+- [Submission Summary](SUBMISSION.md)
 
 ---
 
@@ -117,3 +119,10 @@ See [docs/TEST_REPORT.md](docs/TEST_REPORT.md) and [docs/TDD_LOG.md](docs/TDD_LO
 
 > **Personal Reflection (To be reviewed/finalized by Supriya before submission)**:
 > _[Add your personal reflection on how using Antigravity impacted your TDD workflow, debugging speed, and architectural decisions.]_
+
+---
+
+## Author
+- **Supriya Chaurasiya**
+- GitHub: [https://github.com/supriyachaurasiya1503](https://github.com/supriyachaurasiya1503)
+- Repository: [https://github.com/supriyachaurasiya1503/TDD-Kata-Event-Ticket-Booking-System](https://github.com/supriyachaurasiya1503/TDD-Kata-Event-Ticket-Booking-System)
